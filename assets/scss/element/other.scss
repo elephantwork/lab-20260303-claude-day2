@@ -1,0 +1,246 @@
+.block {
+    @include block;
+}
+
+.delete {
+    @include delete;
+}
+
+.breadcrumbs {
+    display: flex;
+    line-height: 1;
+    margin-bottom: 4px;
+    li {
+        color: $grey;
+        font-size: $size-7;
+        font-weight: 400;
+        padding-right: 1.5em;
+        position: relative;
+        &:not(:last-child):after {
+            content: "";
+            background: $grey;
+            width: 1px;
+            height: 12px;
+            position: absolute;
+            right: 0.75em;
+            top: 1px;
+            transform: rotate(30deg);
+        }
+        a {
+            color: $grey;
+            &:hover {
+                color: $black;
+            }
+        }
+    }
+}
+
+.number {
+    align-items: center;
+    background-color: $background;
+    border-radius: 290486px;
+    display: inline-flex;
+    font-size: $size-medium;
+    height: 2em;
+    justify-content: center;
+    margin-right: 1.5rem;
+    min-width: 2.5em;
+    padding: 0.25rem 0.5rem;
+    text-align: center;
+    vertical-align: top;
+}
+
+.actionbutton {
+    margin: auto;
+    padding: 1rem 2rem;
+    position: relative;
+    transition: all 0.2s ease;
+    &:before {
+        content: "";
+        background: rgba($primary, 0.25);
+        border-radius: 28px;
+        display: block;
+        width: 60px;
+        height: 60px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: all 0.3s ease;
+    }
+    span {
+        font-weight: 900;
+        letter-spacing: 0.125em;
+        text-transform: uppercase;
+        vertical-align: middle;
+        position: relative;
+    }
+    svg {
+        margin-left: 1rem;
+        position: relative;
+        top: 0;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke: #111;
+        stroke-width: 2;
+        transform: translateX(-5px);
+        transition: all 0.3s ease;
+    }
+    &:hover:before {
+        background: $primary;
+        width: 100%;
+    }
+    &:hover svg {
+        stroke: $white;
+        transform: translateX(0);
+    }
+    &:hover span {
+        color: $white;
+    }
+    &:active {
+        transform: scale(0.96);
+    }
+}
+
+.goto {
+    font-size: $size-7;
+    z-index: 8;
+    &.is-top {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+    }
+    &.is-hoverbutton {
+        border-radius: 32px;
+        border: 1px solid #fff;
+        display: flex;
+        align-items: center;
+        width: 64px;
+        height: 64px;
+        opacity: 0;
+        transform: translateX(100%);
+        transition: all .5s;
+        .goto__arrow {
+            background: $white;
+            margin: 0;
+            transform: rotate(90deg);
+            &:after {
+                border-top: 1px solid $white;
+                border-left: 1px solid $white;
+            }
+        }
+    }
+
+    &__button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: fit-content;
+        transform: translateY(200%);
+        transition: all .4s;
+        opacity: 0;
+//        height: 64px;
+//        position: relative;
+        svg {
+            transform: scale(.35) rotate(90deg);
+        }
+        &.is-active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        &:hover .goto__arrow:after {
+            margin-top: -25%;
+        }
+    }
+    &__arrow {
+        background: $grey;
+        display: block;
+        margin-bottom: .5rem;
+        width: 1px;
+        height: 36px;
+        position: relative;
+        
+        &:after {
+            content: "";
+            border-top: 1px solid $grey;
+            border-left: 1px solid $grey;
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            top: -4px;
+            left: 50%;
+            transform: rotate(45deg) translateX(-65%);
+            transition: all .4s;
+        }
+    }
+    
+    @media (min-width: 769px) {
+        &.is-top {
+            right: 5rem;
+        }
+    }
+}
+
+.scroll-style {
+    animation-delay: 1s;
+    &.scroll-show {
+        transform: translateY(8rem);
+        transition: opacity 0.3s 0.25s ease-out, -webkit-transform 2s 0.25s cubic-bezier(0, 1, 0.5, 1);
+        transition: transform 2s 0.25s cubic-bezier(0, 1, 0.5, 1), opacity 0.3s 0.25s ease-out;
+        opacity: 0;
+    }
+    .img-responsive, .videocontainer {
+        img, .video {
+            transform: translateY(-25%);
+            transition: all 3s;
+        }
+    }
+    &.is-visible {
+        opacity: 1;
+        transform: rotateZ(0deg);
+        &.article-photos img, &.img-responsive img, &.is-film .video, &.is-film img {
+            transform: translateY(0);
+        }
+    }
+}
+
+.imagehover {
+    display: block;
+    padding: .5rem 0;
+    position: relative;
+//    mix-blend-mode: color-burn;
+    &:hover .follow-img {
+        transform: translateX(65%) translateY(-50%);
+        visibility: visible;
+        opacity: 1;
+        z-index: 9;
+    }
+
+    .follow-img {
+        border-radius: 16px;
+        object-fit: cover;
+        position: absolute;
+        width: 128px;
+        height: auto;
+        top: 50%;
+        left: 50%;
+        z-index: 0;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateX(-50%) translateY(-50%);
+        transition: all .5s;
+    }
+    @media (min-width: 769px) {
+        .follow-img {
+            border-radius: 24px;
+            width: 240px;
+        }
+    }
+}
+
+.hoverable:hover {
+    cursor: pointer;
+}

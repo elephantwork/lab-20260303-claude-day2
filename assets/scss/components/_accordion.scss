@@ -1,0 +1,94 @@
+.accordion {
+    border-bottom: 1px solid $grey;
+    font-size: $size-normal;
+    width: 100%;
+    &.is-active {
+        border: 1px solid $primary;
+        border-top: none;
+        padding: 2rem 2rem 1rem;
+    }
+    &-title {
+        font-weight: 700;
+        line-height: 1.25;
+    }
+    &-toggle {
+        border-top: 1px solid $grey;
+        padding: 1rem 2.5rem 1.25rem 0;
+        position: relative;
+        cursor: pointer;
+        &:hover {
+            cursor: pointer;
+        }
+        .icon-plus {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            position: absolute;
+            right: 0;
+            top: 1.25rem;
+            &:after, &:before {
+                content: "";
+                position: absolute;
+                transform-origin: 50% 50%;
+                transition: all .2s ease;
+                background: $grey;
+            }
+            &:before {
+                left: 8px;
+                top: 2px;
+                width: 2px;
+                height: 18px;
+            }
+            &:after {
+                left: 0;
+                top: 10px;
+                width: 18px;
+                height: 2px;
+            }
+        }
+        &.active-tab {
+            .icon-plus {
+                &:before {
+                    transform: rotate(90deg);
+                }
+                &:after {
+                    opacity: 0;
+                }
+            }
+        }
+    }
+    &-panel {
+        display: none;
+    }
+    &-panel.is-open {
+        border-bottom: 1px solid $grey;
+        margin-bottom: -1px;
+        padding-bottom: 1rem;
+    }
+    .rule-list {
+        display: none;
+        line-height: 1.75;
+        margin: -1rem auto 2rem;
+        padding: 0 12px 0 32px;
+        li {
+            padding-bottom: .5rem;
+            position: relative;
+            &:last-child {
+                border-bottom: none;
+                margin-bottom: 0;
+                padding-bottom: 0;
+            }
+            strong.title {
+                display: block;
+                flex: .75;
+                margin-right: 1rem;
+            }
+        }
+    }
+    ul.rule-list {
+        list-style-type: square;
+    }
+    ol.rule-list {
+        list-style-type: decimal;
+    }
+}

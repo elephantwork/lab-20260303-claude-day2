@@ -1,0 +1,111 @@
+@import "utilities/_all.scss";
+@import "basic/reset.scss";
+@import "basic/helper.scss";
+
+html {
+    font-size: 15px;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    @media (min-width: 768px) {
+        font-size: 16px;
+    }
+}
+
+body {
+    background: $white;
+    color: $text;
+    position: relative;
+    overflow: hidden;
+    &:before {
+        content: "";
+        background: url(../images/Noise-320x240.gif) 0 0 fixed repeat;
+        background-size: 100px;
+        opacity: .1;
+        width: 100vw;
+        height: 100dvh;
+        position: fixed;
+        pointer-events: none;
+        z-index: 49;
+    }
+    .goto {
+        display: none;
+    }
+    @media (min-width: 768px) {
+        padding-right: 64px;
+        &:before {
+            height: 100vh;
+        }
+        .hover {
+            width: 96px;
+            height: 96px;
+        //    mix-blend-mode: soft-light;
+        }
+        .goto {
+            display: block;
+        }
+    }
+}
+
+body, button, input, select, textarea {
+    font-family: $content-font;
+    font-weight: 400;
+    @media (min-width: 768px) {
+        letter-spacing: .2px;
+    }
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6,
+.hero h1, .intro h1, .section-headline h2, .headtitle {
+    font-family: $title-font;
+    font-weight: 400;
+}
+
+a:link, a:visited {
+	color: $link;
+}
+a:hover, a:focus, .selected {
+    color: $link-hover;
+}
+
+::selection {
+    background-color: $cyan;
+    color: $white;
+}
+
+.outwrapper {
+    min-height: 100vh;
+}
+.maincontent {
+    transform: translateY(-100px);
+    opacity: 0;
+}
+
+#background-beams {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 0;
+    pointer-events: none;
+    @media (max-width: 768px) {
+        transform: scale(3.2);
+    }
+}
+
+#background-beams svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+@import "layout/_header";
+@import "layout/_footer";
+@import "element/_all";
+@import "components/_loading";
+@import "components/_accordion";
+@import "components/_modal";
+@import "layout/_layout";

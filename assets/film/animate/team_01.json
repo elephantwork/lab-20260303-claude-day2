@@ -1,0 +1,59 @@
+{
+    "0:9": {
+        "name": "a03",
+        "paths": [
+            {
+                "time": 0,
+                "duration": 2000,
+                "x": true,
+                "y": true,
+                "rotation": true,
+                "sourceNodeId": "0:6",
+                "easing": "linear",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetRotation": 0,
+                "reverse": false,
+                "sourceNodeName": "p2"
+            }
+        ]
+    },
+    "0:8": {
+        "name": "a04",
+        "paths": [
+            {
+                "time": 240,
+                "duration": 2000,
+                "x": true,
+                "y": true,
+                "rotation": true,
+                "sourceNodeId": "0:6",
+                "easing": "linear",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetRotation": 0,
+                "reverse": false,
+                "sourceNodeName": "p2"
+            }
+        ]
+    },
+    "1:2": {
+        "name": "a01",
+        "paths": [
+            {
+                "time": 0,
+                "duration": 2000,
+                "x": true,
+                "y": true,
+                "rotation": true,
+                "sourceNodeId": "0:7",
+                "easing": "ease-in-sine",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetRotation": 0,
+                "reverse": false,
+                "sourceNodeName": "p1"
+            }
+        ]
+    }
+}

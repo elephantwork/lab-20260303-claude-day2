@@ -1,0 +1,68 @@
+// Colors
+
+$black:        #111827 !default;
+$black-bis:    #1F2937 !default;
+$black-ter:    #374151 !default;
+$grey-darker:  #363737 !default;
+$grey-dark:    #4B5563 !default;
+$grey:         #6B7280 !default;
+$grey-light:   #9CA3AF !default;
+$grey-lighter: #D1D5DB !default;
+$white-ter:    #E5E7EB !default;
+$white-bis:    #F3F4F6 !default;
+$white-50:     #F9FAFB !default;
+$white:        #FFF !default;
+
+$red-ibs:      #D16371;
+$gold:         #CA8E0B;
+$cyan:         #00AC9D;
+$cyan-dark:    #00423D;
+$cyan-bis:     #D9F2F0;
+$purple-bis:   #D2C9C6;
+$brown-bis:    #DEDFD8;
+$summer:       #B5C9C8;
+$green:        #02CE7A;
+$blue:         #007aff;
+$purple:       hsl(217, 71%, 53%);
+$yellow:       hsl(48, 100%, 67%);
+$red:          hsl(348, 100%, 61%);
+$orange:       hsl(14,  100%, 53%);
+
+$alpha: .8;
+
+// typography
+
+$content-font: "Shippori Mincho", "Noto Serif TC", -apple-system,BlinkMacSystemFont,system-ui,Segoe UI,Helvetica,sans-serif,sans-serif-condensed,apple color emoji,segoe ui emoji,segoe ui symbol;
+$title-font: "Crimson Text", "Noto Serif TC", sans-serif;
+$family-sans-serif: -apple-system,BlinkMacSystemFont,system-ui,Segoe UI,Helvetica,sans-serif,sans-serif-condensed,apple color emoji,segoe ui emoji,segoe ui symbol;
+$family-monospace: monospace !default;
+$render-mode: optimizeLegibility !default;
+  
+$size-0: 4.2rem;
+$size-1: 3rem !default;
+$size-2: 2.6rem !default;
+$size-3: 2.25rem !default;
+$size-4: 1.75rem !default;
+$size-5: 1.45rem !default;
+$size-6: 1.25rem !default;
+$size-7: 13px !default;
+$size-normal: 15px;
+
+// Responsiveness
+
+$gap: 32px !default;
+$mobile: 320px !default;
+$tablet: 769px !default;
+$desktop: 960px + (2 * $gap) !default;
+$widescreen: 1152px + (2 * $gap)  !default;
+$fullhd: 1344px + (2 * $gap)  !default;
+$fullhdplus: 1658px + (2 * $gap)  !default;
+
+// Miscellaneous
+
+$easing: ease-out !default;
+$radius-small: 4px !default;
+$radius: 16px !default;
+$radius-large: 32px !default;
+$radius-rounded: 290486px !default;
+$speed: 86ms !default;

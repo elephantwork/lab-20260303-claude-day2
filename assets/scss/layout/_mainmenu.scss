@@ -1,0 +1,58 @@
+@media (max-width: 768px) {
+    .burgers {
+        display: flex;
+        position: absolute;
+        left: 24px;
+    //    top: 0;
+    }
+    .burger {
+        display: block;
+        position: relative;
+        width: 3rem;
+        height: 3rem;
+        margin: 0.5rem;
+        span {
+            user-select: none;
+            position: absolute;
+            margin: 0.0625rem auto 0.525rem -0.75rem;
+            text-indent: -999em;
+            top: 50%;
+            left: 50%;
+            margin-top: -0.0625rem;
+            cursor: pointer;
+        }
+        span, span:before, span:after {
+            display: block;
+            width: 1.5rem;
+            height: 0.125rem;
+            background-color: $primary;
+            transition: 0.3s;
+            opacity: 1;
+        }
+        span:before,
+        span:after {
+            position: absolute;
+            content: "";
+        }
+        span:before {
+            top: -0.525rem;
+        }
+        span:after {
+            top: 0.525rem;
+        }
+        input:checked + span:before,
+        input:checked + span:after {
+            top: 0px;
+            margin-top: -0.5875rem;
+        }
+        input:checked + span {
+            background-color: transparent;
+        }
+        input:checked + span:before {
+            transform: translateY(0.525rem) rotate(45deg);
+        }
+        input:checked + span:after {
+            transform: translateY(0.525rem) rotate(-45deg);
+        }
+    }
+}

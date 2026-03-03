@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-df5589a1-f0f3-427d-b711-6fad300ce629" data-name="圖層 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 771.4 586.93">
+  <g id="uuid-c29852a3-2c01-4ec6-b269-b11bd1e82b2d" data-name="p1">
+    <ellipse cx="344.03" cy="288.29" rx="416.57" ry="164.95" transform="translate(-104.57 273.3) rotate(-38.05)" style="fill: none; stroke: #ccc; stroke-miterlimit: 10;"/>
+  </g>
+  <g id="uuid-fa4e94cc-2e6d-45c6-a4a3-b1c54e5a18a1" data-name="p2">
+    <ellipse cx="385.71" cy="357.48" rx="416.57" ry="164.95" transform="translate(-113.58 192.34) rotate(-24.52)" style="fill: none; stroke: #ccc; stroke-miterlimit: 10;"/>
+  </g>
+  <g id="uuid-2dc06149-3bf7-404b-9033-05a91c23d7c7" data-name="a1">
+    <circle cx="728.98" cy="309.07" r="5" style="fill: #00ac9d; stroke-width: 0px;"/>
+  </g>
+  <g id="uuid-83943576-45a9-4e5a-863b-838ce2083ca9" data-name="a2">
+    <circle cx="331.98" cy="96.07" r="5" style="fill: #00ac9d; stroke-width: 0px;"/>
+  </g>
+  <g id="uuid-6438af26-22e1-4ccf-8fbf-a384cbab8f7b" data-name="a3">
+    <circle cx="390.98" cy="459.07" r="5" style="fill: #00ac9d; stroke-width: 0px;"/>
+  </g>
+  <g id="uuid-a08f29ab-06e7-4e71-95e8-335ae1c03af4" data-name="a4">
+    <circle cx="671.98" cy="31.07" r="5" style="fill: #00ac9d; stroke-width: 0px;"/>
+  </g>
+</svg>

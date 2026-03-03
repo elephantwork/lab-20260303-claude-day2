@@ -1,0 +1,22 @@
+.container {
+    margin: 0 auto;
+    position: relative;
+    max-width: 1200px;
+    width: 90vw;
+    &.is-fluid {
+        margin-left: $gap;
+        margin-right: $gap;
+        max-width: none;
+        width: auto;
+    }
+    &.is-wide {
+        max-width: 840px;
+        width: 85%;
+    }
+    &.is-fullwidth {
+        width: 100%;
+        max-width: 2560px;
+    }
+    @media screen and (min-width: 769px) {
+    }
+}

@@ -1,0 +1,45 @@
+@keyframes scroll {
+    0% {
+        transform: translate(10px, 10px);
+    }
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes scrollDown {
+    0% {
+        transform: translateY(0);
+        height: 0;
+    }
+    100% {
+        transform: translateY(120px);
+        height: 120px;
+    }
+}
+
+@keyframes intro-top {
+    0% {top: -20rem;opacity: 0} 
+    100% {top: -4rem;opacity: 1} 
+}
+
+@keyframes intro-bottom {
+    0% {bottom: -10rem} 
+    100% {bottom: 35%} 
+}
+
+@keyframes intro-right {
+    0% {right: -15%; } 
+    100% {right: -5%} 
+}
+
+@keyframes intro-left {
+    0% {left: -35%} 
+    100% {left: -20%}
+}
+
+@keyframes move {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(2rem); }
+    100% { transform: translateY(0); }
+}

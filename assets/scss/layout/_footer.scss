@@ -1,0 +1,95 @@
+.site-footer {
+    opacity: 0;
+    position: relative;
+    .footer-wrapper {
+        margin: auto;
+        padding: 2rem 0;
+    }
+    .footer-info {
+        line-height: 1.35;
+        &_headline {
+            font-size: $size-0;
+            font-weight: 600;
+            margin-bottom: .5rem;
+        }
+        &_items:not(:last-child) {
+            margin-bottom: 1rem;
+        }
+        &_title {
+            color: $grey;
+            font-size: $size-7;
+            font-weight: 700;
+            margin-bottom: .5rem;
+        }
+    }
+    .footer-logo {
+        text-align: center;
+        &_img {
+            display: flex;
+            justify-content: center;
+            img {
+                width: 135px;
+            }
+        }
+    }
+    .footer-copyright {
+        font-size: $size-7;
+        margin-top: 1rem;
+    }
+    .motionsvg {
+        position: absolute;
+        right: 0;
+        bottom: -10%;
+    }
+    .motionsvg .motionsvg__line {
+      stroke-dashoffset: 1257.06201171875px;
+      stroke-dasharray: 1257.06201171875px;
+      -webkit-transition: stroke-dashoffset 1.5s ease-in-out 0s;
+              transition: stroke-dashoffset 1.5s ease-in-out 0s;
+    }
+    .motionsvg.is-visible .motionsvg__line {
+        stroke-dashoffset: 2515px;
+    }
+    @media (max-width: 768px) {
+        .footer-logo {
+            border-top: 1px solid $grey-light;
+            margin-top: 2rem;
+            padding-top: 2rem;
+        }
+        .motionsvg {
+            position: absolute;
+            right: -20%;
+            bottom: -20%;
+        }
+    }
+    @media (min-width: 769px) {
+        .footer-wrapper {
+            display: flex;
+            column-gap: 4rem;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        .footer-info {
+            display: flex;
+            align-items: center;
+            column-gap: 1rem;
+            width: 60%;
+            &_headline {
+                font-size: $size-0;
+                margin: 0 0 0 -1rem;
+                writing-mode: vertical-rl;
+                transform: rotate(180deg);
+    //            transform-origin: center center;
+            }
+            &_items:not(:last-child) {
+                margin-bottom: 1.5rem;
+            }
+        }
+        .footer-logo {
+            text-align: right;
+            &_img {
+                justify-content: center;
+            }
+        }
+    }
+}
